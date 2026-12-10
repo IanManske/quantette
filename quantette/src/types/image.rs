@@ -502,7 +502,7 @@ where
 
 impl<Color, Container> Eq for Image<Color, Container>
 where
-    Color: PartialEq<Color>,
+    Color: Eq,
     Container: AsRef<[Color]>,
 {
 }
